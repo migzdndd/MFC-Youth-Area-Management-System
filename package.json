@@ -18,7 +18,7 @@
     "verify:brain": "node scripts/verify-brain-network.js"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.5.3",
+    "@capacitor/cli": "^8.7.1",
     "@tauri-apps/cli": "^2.12.2",
     "@vitejs/plugin-react": "^6.1.2",
     "electron": "^44.7.0",
